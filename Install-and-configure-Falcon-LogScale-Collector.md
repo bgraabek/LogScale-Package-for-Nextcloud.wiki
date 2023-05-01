@@ -6,7 +6,7 @@ A configuration file for the LogScale collector to collect Nextcloud logs could 
 ~~~~
 sources:
   nextcloud_logs:
-    parser: nextcloud
+    parser: nextcloud/nextcloud:nextcloud
     type: file
     include: /path/to/*.log
     exclude: /path/to/updater.log
