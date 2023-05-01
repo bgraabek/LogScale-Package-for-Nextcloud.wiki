@@ -17,4 +17,14 @@ sinks:
     token: <ingest-token>
     url: <ingest-url>
 ~~~~
-Make sure to replace “/path/to” with the actual path.
+## Parameters to change in the LogScale collector configuration file
+### include and exclude
+Set the path to where the Nextcloud logs are located
+### token
+* Within the repository where you want Nextcloud events to be ingested, click on "Settings"
+* In the left-hand menu, click on "Ingest tokens"
+* In the "Tokens" table, click on the eye for the token named "default"
+* Copy the token value and add it to the collector config file
+### url
+If you are using the Falcon LogScale Community edition, the url will be: https://cloud.community.humio.com  
+Add it to the collector config file
