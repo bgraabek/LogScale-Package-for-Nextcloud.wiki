@@ -1,7 +1,8 @@
+## Installing the LogScale collector
 The LogScale collector must be installed on the host where Nextcloud writes its log files.
 For information on installing the LogScale collector on Linux hosts, see:
 <https://library.humio.com/falcon-logscale/log-shippers-log-collector-install-linux.html>
-
+## LogScale collector configuration file
 A configuration file for the LogScale collector to collect Nextcloud logs could look as follows:
 ~~~~
 sources:
